@@ -5,7 +5,7 @@ Op 28 september had ik samen met mijn squad een stand-up met Bouwdewijn waaruit 
 
 ## De tien schetsen
 De tien schetsen
-* ![IMG_7786](ht
+* ![IMG_7786](https://user-images.githubusercontent.com/112857487/195642426-afa885a9-f063-4a5d-8950-9fc1908cec0d.JPG)
 * ![2](https://user-images.githubusercontent.com/112857487/195642195-5901e0b9-ce64-4768-94b5-c55ec879efa2.jpg)
 * ![3](https://user-images.githubusercontent.com/112857487/195642210-798ff943-555b-49dc-aac9-750bf207ef75.jpg)
 
