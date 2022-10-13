@@ -3,7 +3,7 @@ Ik heb mijn website af en toe gepusht via Github Desktop naar Github. Hierdoor k
 
 ## Website
 
-Dit is de link naar de website: https://wesleyschorel.github.io/the-client-case/
+Dit is de live url naar de website: https://wesleyschorel.github.io/the-client-case/
 
 ### Alle Linkjes
 * Afbeeldingen: https://wesleyschorel.github.io/the-client-case/Afbeeldingen.html
