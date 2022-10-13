@@ -10,3 +10,28 @@
         <a href="Teksten.html"><i class="fa fa-fw fa-book"></i> Teksten</a>
     </div>
 ```
+```css
+.sidebar {
+  height: 100%;
+  width: 200px;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #b9005f;
+  overflow-x: hidden;
+  padding-top: 16px;
+}
+
+.sidebar a {
+  padding: 6px 16px 12px 16px;
+  text-decoration: none;
+  font-size: 20px;
+  color: #ffffff;
+  display: block;
+}
+
+.sidebar a:hover {
+  color: #ffc2e2;
+}
+```
