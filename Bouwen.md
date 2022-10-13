@@ -1,5 +1,5 @@
 # Bouwen
-##Pre tag
+## Pre tag
 Tijdens het bouwwen van de website moest ik content toevoegen waarin code zichtbaar moest zijn op de website. Ik heb tijdens het bouwen geleerd hoe dit moet. Ik heb hiervoor een pre tag gebruikt.
 
 _De code pre definieert voorgeformatteerde tekst. Tekst in een pre-element wordt weergegeven in een lettertype met een vaste breedte, en de tekst behoudt zowel spaties als regeleinden. De tekst wordt precies zo weergegeven als in de HTML-broncode staat._
@@ -13,7 +13,7 @@ pre {
 }
 ```
 
-##Overflow
+## Overflow
 Op de telefoon is de zichtbaarheid van het element kleiner waardoor de tekst buiten het element komt. Ik heb dit opgelost door een media query toe te voegen. In de media query heb ik een `overflow-x: scroll;` gezet waardoor de code niet buiten het element zal komen.
 
 _Overflow-x geeft aan of de inhoud moet worden ingekort en of er een scrol(schuif)balk moet worden toegevoegd._
