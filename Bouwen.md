@@ -1,4 +1,6 @@
 # Bouwen
+Tijdens de bouwfase kwam ik een paar uitdagingen tegen. De content die ik wilde toevoegen op de website had code afgebeeld. Dus ik moest een manier zoeken om code af te beelden op de website zonder dat hij de code in het `HTML` bestand om vormde tot daadwerkelijke code die wordt uitgevoerd.
+
 ## Pre tag
 Tijdens het bouwwen van de website moest ik content toevoegen waarin code zichtbaar moest zijn op de website. Ik heb tijdens het bouwen geleerd hoe dit moet. Ik heb hiervoor een pre tag gebruikt.
 
