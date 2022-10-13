@@ -1,1 +1,1 @@
-* # [Analyse](https://github.com/WesleySchorel/the-client-case/wiki/Analyse)
+* ## [🔍 Analyse](https://github.com/WesleySchorel/the-client-case/wiki/Analyse)
