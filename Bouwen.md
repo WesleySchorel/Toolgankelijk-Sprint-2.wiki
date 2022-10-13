@@ -1,7 +1,7 @@
 ## Bouwen
 Tijdens het bouwwen van de website moest ik content toevoegen waarin code zichtbaar moest zijn op de website. Ik heb tijdens het bouwen geleerd hoe dit moet. Ik heb hiervoor een pre tag gebruikt.
 
-De code <pre> definieert voorgeformatteerde tekst. Tekst in een <pre>-element wordt weergegeven in een lettertype met een vaste breedte, en de tekst behoudt zowel spaties als regeleinden. De tekst wordt precies zo weergegeven als in de HTML-broncode staat.
+De code pre definieert voorgeformatteerde tekst. Tekst in een pre-element wordt weergegeven in een lettertype met een vaste breedte, en de tekst behoudt zowel spaties als regeleinden. De tekst wordt precies zo weergegeven als in de HTML-broncode staat.
 
 ```css
 pre {
