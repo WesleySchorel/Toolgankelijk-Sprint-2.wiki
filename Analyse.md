@@ -3,10 +3,3 @@ De analysefase bestond uit twee onderdelen: De briefing en het doornemen van de 
 
 ## Onze debriefing:
 https://github.com/WesleySchorel/the-client-briefing-debriefing/wiki/Debriefing
-
-# Ontwerpen
-
-
-# Bouwen
-# Integreren
-# Testen
