@@ -1,5 +1,5 @@
 # Ontwerpen
-Bij het ontwerpen moest ik de eisen van de oprachtgever in het achterhoofd houden. De opdrachtgever heeft ons een styleguide gegeven met eisen hoe het logo op de website moet verschijnen en welke kleurcodes er gebruikt mogen worden. Het was dus belangerijk om tijdens het maken van de schetsen rekening te houden met waar en hoe groot ik het logo tekende. 
+Bij het ontwerpen moest ik de eisen van de oprachtgever in het achterhoofd houden. De opdrachtgever heeft ons een styleguide gegeven met eisen hoe het logo op de website moet verschijnen en welke kleurcodes er gebruikt mogen worden. Het was dus belangerijk om tijdens het maken van de schetsen rekening te houden met waar en hoe groot ik het logo tekende. Ik heb rekening gehouden met het kleurenpallet en ik kwam tijdens het bouwen van de website om het kleurenpallet ook toe te passen in de scrollbalk aan de zijkant.
 
 Op 28 september had ik samen met mijn squad een stand-up met Bouwdewijn waaruit bleek dat de opdracht die we gekregen hadden van de opdrachtgever onduidelijk was. We hebben besproken wat wij dachten dat de opdracht inhield en wat de anderen dachten. Sommige schetsen moesten een klein beetje aangepast worden. Ik heb uiteindelijk 10 schetsen, 1 definitieve schets en 2 breakdownschetsen (1 breakdownschets voor mobiel en 1 breakdownschets voor desktop).
 
